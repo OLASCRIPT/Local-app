@@ -1,0 +1,130 @@
+*{
+    box-sizing:content-box;
+    
+    
+} 
+
+
+body{
+    padding: 0px;
+    margin:0px ;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.wrapper{
+    width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid red;
+    
+ }
+
+
+
+.headerwrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 90px;
+   
+ }
+    .wrap-app{
+    background-image: url("/Assets/heroimge1.jfif");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:center;
+     width: 100%; 
+    min-height: 1000px;  
+    }
+
+    .header-nav a{
+    margin: 30px;
+    font-size: 15px;
+    color:#fff ;
+    text-decoration: none;
+    font-weight: bold;
+}
+.header-sidelogo img{
+    margin: 10px;
+}
+.hero-wrap{
+   /* width: 50% ;  
+   height: 70%;  */
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  margin: 270px 400px;
+  padding: 0px;
+}
+.hero-wrap h2{
+    font-size: 65px;
+    width: 800px;
+    color: #fff;
+    line-height: fit-content;
+    text-align: center;
+    overflow: hidden;
+    margin-bottom: 30px;
+
+
+}
+.hero-wrap p{
+    width: 550px;
+    color: #fff;
+    font-weight: none;
+    font-size: 16px;
+    text-align: center;
+}
+
+.button_1{
+    width:150px ;
+    height:42px ;
+    border-radius:6px ;
+    border:none ;
+    background-color:#00A651 ;
+    color: #fff;
+    font-size: 16px;
+    margin: 15px;
+}
+
+.Service-Hero{
+    border: 2px solid lawngreen;
+    background-color: blue;
+}
+
+
+.sevice-Hero-card{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    height:300px ;
+    /* border: 2px solid red; */
+    text-align: center;
+    background-color: #fff;
+    margin-top: 0px;
+
+}
+.Service-car{
+    width:350px ;
+    height:200px ;
+    border: 2px solid yellow;
+   
+}
+
+
+ .Service-head{
+    height: 54px;
+    /* border: 2px solid green; */
+    margin: 0px;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+    padding: 40px;
+}
+
+
+
+
+
+
